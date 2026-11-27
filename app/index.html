@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHunt Friday — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="31 real Black Friday and Cyber Monday deals, each checked at its store on 27 Nov 2026, with an honest verdict on whether it is really a deal. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Black Friday 2026 · Checked today</p>
+    <h1>DealHunt <span class="accent">Friday</span></h1>
+    <p class="tagline">Real Black Friday and Cyber Monday deals — each one found and
+      price-checked at its store on <strong>27 Nov 2026</strong>, with an honest
+      verdict on whether it is actually a deal.</p>
+  </div>
+</header>
+
+<ul class="stats" aria-label="Finder totals">
+  <li><span class="num" id="stat-deals">–</span><span class="lbl">deals checked</span></li>
+  <li><span class="num" id="stat-stores">–</span><span class="lbl">stores</span></li>
+  <li><span class="num" id="stat-saving">–</span><span class="lbl">total saving vs list</span></li>
+  <li><span class="num" id="stat-best">–</span><span class="lbl">biggest discount</span></li>
+  <li><span class="num" id="stat-newlows">–</span><span class="lbl">new lows</span></li>
+</ul>
+
+<section class="controls" aria-label="Search and filters">
+  <div class="search-row">
+    <input type="search" id="search" placeholder="Search deals — try “airpods”, “lego”, “dyson”…" aria-label="Search deals">
+    <select id="store-filter" aria-label="Filter by store"></select>
+    <select id="discount-filter" aria-label="Filter by discount"></select>
+    <select id="sort" aria-label="Sort deals"></select>
+  </div>
+  <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+  <div class="controls-foot">
+    <p id="result-count" aria-live="polite">Loading deals…</p>
+    <button type="button" id="clear-filters">Clear all filters</button>
+  </div>
+</section>
+
+<main class="grid" id="deal-grid" aria-label="Deals"></main>
+
+<section class="legend" aria-label="How to read the verdicts">
+  <h2>Is it really a deal?</h2>
+  <ul>
+    <li><strong>NEW LOW</strong> The lowest price the store has listed for it.</li>
+    <li><strong>STRONG DEAL</strong> A real bargain — a big cut on a product that rarely drops.</li>
+    <li><strong>ROUTINE SALE</strong> An ordinary seasonal cut; fine if you need it now.</li>
+    <li><strong>WEAK LIST PRICE</strong> The headline discount is measured against a raised list price, so the saving is smaller than it looks.</li>
+  </ul>
+</section>
+
+<section class="method" aria-label="How prices were checked">
+  <h2>How the prices were checked</h2>
+  <p>Every deal on this page was found and checked in one session on
+    27 Nov 2026 (WIB) by reading the price at the store itself or in a deals
+    roundup that names the store and the price. Each card names its source and
+    the time it was checked. Discounts are computed from the two prices shown,
+    so they always add up.</p>
+  <p>Prices can change fast on Black Friday — the store page is the final word
+    before you buy. Where the same product is cheaper at another store, the
+    card says so.</p>
+</section>
+
+<footer>
+  <p>DealHunt Friday — an independent deal finder. Not affiliated with Amazon,
+    Best Buy, Walmart, Target, Costco or Kohl&rsquo;s. Store names are used only
+    to say where each deal was found.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
